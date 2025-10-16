@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thanus Quive — Portfólio</title>
+  <meta name="description" content="Portfólio de Thanus Quive — Técnico de Suporte Informático | Redes | Projectos" />
+
+  
+  <style>
+    :root{
+    
+      --card:#051441;
+      --muted:#94a3b8;
+      --accent:rgb(28, 198, 204);
+      --text:#f8fafc;
+      --container:1100px;
+      --radius:12px;
+      --glass: rgba(255, 255, 255, 0.6);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height: 100px;
+    margin:0;
+  padding: 0; }
+   
+     body{
+       
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient( 135deg, #011931, #0a357e);
+      color:white;
+      background-attachment: fixed;
+      line-height:1.5;
+    }
+
+    
+    .wrap{
+      max-width:var(--container);
+      margin:32px auto;
+      padding:24px;
+    }
+
+    
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:28px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      text-decoration:none;
+      color:var(--text);
+    }
+    .brand .logo{
+      width:40px;
+      height:40px;
+      border-radius:8px;
+      background:linear-gradient(135deg,var(--accent),#1e293b);
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:16px;
+      box-shadow: 0 6px 20px rgba(14,165,164,0.12);
+    }
+    nav{
+      display:flex;
+      gap:18px;
+      align-items:center;
+    }
+    nav a{
+      text-decoration:none;
+      color:var(--muted);
+      font-weight: 600;
+    }
+    .cta{
+      padding:8px 14px;
+      background:var(--accent);
+      color:white;
+      border-radius:8px;
+      font-weight:700;
+      text-decoration:none;
+      box-shadow: 0 6px 18px rgba(0, 20, 20, 0.12);
+    }
+
+  
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:28px;
+      align-items:center;
+      margin-bottom:20px;
+    }
+    .hero-left{
+      padding:28px;
+      background:#0a357e;
+      border-radius:var(--radius);
+      box-shadow: 0 8px 30px rgba(217, 223, 236, 0.06);
+    }
+    .intro{
+      font-size:29px;
+      font-weight:800;
+      margin:0 0 8px 0;
+      letter-spacing:-0.5px;
+    }
+    .subtitle{
+      color: var(--muted);
+      margin:0 0  17px 0;
+      font-weight:600;
+    }
+    .links{
+      display:flex;
+      gap: 19px;
+      margin-top:7px;
+      flex-wrap:wrap;
+    }
+    .link{
+      text-decoration:none;
+      color:var(--accent);
+      font-weight:700;
+      border:2px solid rgba(4, 83, 88, 0.849);
+      padding: 8px 19px;
+      border-radius:19px;
+      background:transparent;
+    }
+
+    
+    .profile{
+      background: #051441;
+      border-radius: 20px;
+      padding: 18px;
+      text-align: center;
+      box-shadow: 0 0 40px#010d20;
+      
+    }
+    .avatar img{
+      width:130px;
+      height:130px;
+      border-radius:50%;
+    
+      display:inline-block;
+      object-fit: cover;
+      
+      margin:0 auto 12px auto;
+      border:4px solid rgba(244, 247, 247, 0.76);
+    }
+    .name{
+      font-weight:800;
+      margin:8px 0 4px 0;
+    }
+    .role{color:var(--muted); font-weight:00; margin:0 0 8px 0}
+
+    
+    section{
+      margin-bottom:24px;
+    }
+    .two-col{
+      display:grid;
+      grid-template-columns:1fr 320px;
+      gap:20px; 
+
+    }
+
+    .card{
+      background:var(--card);
+      padding:18px;
+      border-radius:12px;
+      box-shadow: 0 8px 24px rgba(12, 12, 12, 0.04);
+    }
+
+    h2{
+      margin:0 0 12px 0;
+      font-size:20px;
+      letter-spacing:-0.2px;
+    }
+    p.lead{color:var(--muted); margin:0 0 12px 0}
+
+  
+    .skills{
+      display:flex;
+      gap:9px;
+      flex-wrap: wrap;
+    }
+    .skill{
+      padding:8px 10px;
+      border-radius:999px;
+      background:white;
+      color:black;
+      font-weight:600;
+      border:1px solid rgba(15,23,42,0.03);
+      font-size:13px;
+    }
+
+    
+    .projects-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:30px;
+    }
+    .project{
+      background:linear-gradient(180deg,#011b55,#050377);
+      border-radius:10px;
+      padding:14px;
+      border:1px solid rgba(7, 25, 107, 0.04);
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+    }
+    .project h3{margin:1px; font-size:16px}
+    .project p{margin:0; color:var(--muted); font-size:14px; flex:1}
+    .project .actions{display:flex; gap:8px; margin-top:8px}
+    .btn{
+      padding:8px 10px;
+      border-radius:8px;
+      text-decoration:none;
+      font: weight 100px;
+      display:inline-block;
+      font-size:14px;
+      border:1px solid rgba(16, 57, 240, 0.06);
+    }
+    .btn-outline{ color:rgb(7, 163, 168)}
+    .btn-primary{background:rgb(9, 137, 141); color:rgb(248, 244, 244); border:0}
+    
+
+  
+    .contact-grid{display:grid;grid-template-columns:1fr 320px; gap:20px}
+    .contact-info p{margin:6px 0; color:var(--muted)}
+    .form-row{display:flex; gap:700px;}
+    .form-row input, textarea, input[type="email"]{
+      width:100%; 
+      padding:10px 12px;
+      border-radius:8px;
+      border:1px solid rgba(2,6,23,0.06); 
+    
+    }
+    textarea{min-height:110px; resize:vertical; padding-top:10px; }
+
+    footer{
+      margin-top:28px;
+      color:var(--muted);
+      font-size:13px;
+      text-align:center;
+    }
+
+  
+    @media (max-width:980spx){
+      .hero{grid-template-columns:1fr; }
+      .two-col, .contact-grid{grid-template-columns:1fr;}
+      nav{display:none}
+      .wrap{padding:10px}
+  
+    }
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand">
+        <span class="logo">TQ</span>
+        <div>
+          <div style="font-weight:800">Thanus Quive</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:2px">Técnico de Suporte Informático</div>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#sobre">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#formacao">Formação</a>
+        <a href="#projetos">Projetos</a>
+        <a class="cta" href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    
+    <main>
+      <section class="hero" aria-labelledby="intro-title">
+        <div class="hero-left card">
+          <h1 id="intro-title" class="intro">Olá, eu sou o Thanus</h1>
+          <p class="subtitle">Técnico de Suporte Informático — focado em redes, manutenção e sistemas operativos.</p>
+          <p class="lead">Estudante de Técnico de Suporte Informático no Instituto de Transportes e Comunicações. Trabalho com instalação de sistemas, configuração de redes locais, e resolução de problemas de hardware e software.</p>
+
+          <div class="links" role="list">
+            <a class="link" href="https://wa.me/258857381059" aria-label="whatsapp" target="_blank">whatsapp</a>
+            <a class="link" href="https://www.linkedin.com/in/Thanus-Addison" aria-label="LinkedIn">LinkedIn    </a>
+            <a class="link" href="THANUS ADDISON QUIVE.pdf" aria-label="Currículo (PDF)">Currículo</a>
+          </div>
+        </div>
+
+        <aside class="profile" aria-labelledby="profile-name">
+          <div class="avatar" role="img" aria-label="Foto de perfil — Thanus">
+            <img src="perfil.jpeg" alt="Quive"> 
+          </div>
+          <div id="profile-name" class="name">Thanus Quive</div>
+          <div class="role">Técnico de Suporte Informático</div>
+          <div style="color:var(--muted); font-weight:600; font-size:14px; margin-top:8px">
+            Maputo, Moçambique
+          </div>
+
+          <div style="margin-top:14px; display:flex; gap:10px; justify-content:center">
+            <a class="btn btn-outline" href="#projetos">Ver projetos</a>
+            <a class="btn btn-primary" href="#contacto">Falar comigo</a>
+          </div>
+        </aside>
+      </section>
+
+      
+      <section id="sobre" class="two-col" aria-labelledby="sobre-title">
+        <div class="card">
+          <h2 id="sobre-title">Sobre mim</h2>
+          <p class="lead">Sou um técnico em formação com experiência prática em eletrecidade Industial nivel 
+            3 com destaque para instalação residencial e 
+            eletronica e agora adicionei a minha formação instalação de sistemas operativos (Windows, Linux), gestão de partições e backups, e 
+            configuração básica de redes em cisco packet tracer.Um jovem em aprendisado continuo na area de tecnologias de informacao gosto de aprender coisas novas.</p>
+             .</p>
+
+          <p><strong>Resumo rápido:</strong></p>
+          <ul>
+            <li>Instalação e manutenção de Windows e distribuições Linux.</li>
+            <li>Backup, recuperação e partições de disco.</li>
+            <li>Configuração de redes LAN, DHCP e teste de conectividade(Ping).</li>
+            <li>Conhecimentos avançados em Microsoft Office.</li>
+          </ul>
+        </div>
+
+        <aside class="card">
+          <h2 id="skills">Skills</h2>
+          <div class="skills" aria-hidden="false">
+            <span class="skill">Windows</span>
+            <span class="skill">Linux (básico)</span>
+            <span class="skill">Redes LAN</span> 
+            <span class="skill">Programação Web</span>
+            <span class="skill">Partições & Backups</span>
+            <span class="skill">Microsoft Office Avançado</span>
+            <span class="skill">virtual box</span>
+            <span class="skill">Instalação Residencial</span>
+            <span class="skill">Eletrônica</span>
+          </div>
+        </aside>
+      </section>
+
+      
+      <section id="formacao" class="card" aria-labelledby="formacao-title">
+        <h2 id="formacao-title">Formação</h2>
+        <p class="lead"></p>
+
+        <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:12px">
+          <div style="min-width:220px; flex:1" class="card">
+            <strong>Técnica</strong>
+            <ul>
+              <li><strong>Técnico Electrecidade Industrial CV-3</strong> </li>
+              <li><strong>Técnico de Suporte Informático</strong></li>
+       
+            </ul>
+          </div>
+
+          <div style="min-width:220px; flex:1" class="card">
+            <strong>Outros</strong>
+            <p class="lead">Elaboração de instalação Residencial</p>
+            <p class="lead">Elaboração projectos eletrônicos de pontes retificadoras</p>
+            <p class="lead">Projetos práticos: instalação de SO em VBox, partições, backups,<br> configuração de redes locais.</p>
+            <p class="lead">Configuração de redes com IPs dinâmicos estáticos</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projetos" class="card" aria-labelledby="projetos-title">
+        <h2 id="projetos-title">Projetos</h2>
+        <p class="lead">Meus projectos demonstram competências técnicas.</p>
+
+        <div class="projects-grid">
+          <article class="project" aria-labelledby="p1">
+            <h3 id="p1">Instalação de Windows 7/Linux ubunto em VBox.</h3>
+            <p>Configuração de máquinas virtuais, instalação de drivers.</p>
+            <div class="actions">
+          
+              <a class="btn btn-primary" href="Screenshot (108).png" target="_blank" >Mais detalhes</a>
+            </div>
+          </article>
+
+          <article class="project" aria-labelledby="p2" class="project">
+            <h3 id="p2">Transformador</h3>
+            <p>Uma ponte retificadora de corrente.</p>
+            <div class="actions">
+              
+              <a class="btn btn-primary" href="carregador.jpeg"   target="_blank">Mais detalhes</a>
+            </div>
+          </article>
+
+          <article class="project" aria-labelledby="p3">
+            <h3 id="p3">Uma rede 7 compudadores um switch e um Servidor com servico DHCP activo</h3>
+            <p>Implementação de rede local com DHCP, partilha de ficheiros e teste de conectividade.</p>
+            <div class="actions">
+            
+              <a class="btn btn-primary" href="Screenshot (124).png" target="_blank">Mais detalhes</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    
+      <section id="contacto" class="card" aria-labelledby="contacto-title">
+        <h2 id="contacto-title">Contacto</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="lead">Gostou de algum projecto  Contacta-me:</p>
+            <p><strong>Email:</strong> <a href="mailto:thaddison10quive@gmail.com">thaddison10quive@gmail.com</a></p>
+            <p><strong>Localização:</strong> Maputo, Moçambique</p>
+            <p><strong>Telefone:</strong> +258 857381059</p>
+            
+          </div>
+
+          <form class="card" onsubmit="handleContact(event)" aria-label="Formulário de contacto">
+            <label style="display:block; margin-bottom:8px; font-weight:700">Enviar mensagem</label>
+            <input id="name" required placeholder="Nome" />
+            <input id="email" type="email" required placeholder="E-mail" style="margin-top:8px"/>
+            <textarea id="message" required placeholder="Escreve a tua mensagem..." style="margin-top:8px"></textarea>
+            <div style="display:flex; gap:8px; margin-top:10px">
+              <button type="submit" class="btn btn-primary">Enviar</button>
+              <button type="button" onclick="clearForm()" class="btn btn-outline">Limpar</button>
+            </div>
+            <div id="form-msg" style="margin-top:10px;color:var(--muted);font-size:13px"></div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> Thanus Quive — Técnico de Suporte Informático • 
+    </footer>
+  </div> 
+  <script>
+
+  
+  document.getElementById('year').innerText = new Date().getFullYear();
+
+  
+  function handleContact(e) {
+    e.preventDefault(); 
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    if (!name || !email || !message) {
+      alert('Por favor, preenche todos os campos.');
+      return;
+    }
+
+    const out = document.getElementById('form-msg');
+    out.style.color = 'green';
+    out.innerText = `Obrigado ${name}! A tua mensagem foi registada com sucesso. Email: ${email}.`;
+
+    
+    setTimeout(() => {
+      clearForm();
+    },1800);
+  }
+
+
+  function clearForm() {
+    document.getElementById('name').value = '';
+    document.getElementById('email').value = '';
+    document.getElementById('message').value = '';
+    document.getElementById('form-msg').innerText = '';
+  }
+</script>
+
+
+  
+</body>
+</html>
